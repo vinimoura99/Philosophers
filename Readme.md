@@ -1,14 +1,3 @@
-Perfeito 🔥 Vinicius!
-Abaixo está o **README final completo**, em **Markdown profissional**, com tudo unificado:
-✅ Introdução e overview do projeto
-✅ Explicações técnicas (forks, mutex, scientific notation, getters/setters)
-✅ Tabela de erros de pthread
-✅ Estrutura de diretórios com responsabilidades
-✅ E um **Table of Contents clicável** para navegação no GitHub.
-
----
-
-````markdown
 # 🍽️ Philosophers
 
 > *“Even philosophers need to eat... but not at the same time.”*  
